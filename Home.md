@@ -35,7 +35,7 @@ In the solr-7.7.1/ folder
  
 OR 
 
-### Alternative Configuration 
+#### Alternative Configuration 
 ‘rails new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb' 
 Use ‘rails generate blacklight:install --devise --marc --solr_version=7.7.1 
  
