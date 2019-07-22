@@ -33,11 +33,12 @@ gem ‘blacklight’```
 
 1. Run: ```bin/rails db:migrate RAILS_ENV=development ```
  
-OR 
+***
 
 #### Alternative Configuration 
-‘rails new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb' 
-Use ‘rails generate blacklight:install --marc --solr_version=7.7.1 
+```rails new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb``` 
+<br/>
+```rails generate blacklight:install --marc --solr_version=7.7.1 ```
  
 Note: Alternative configuration includes the addition of the blacklight gem to the Gemfile,  the generation of the rake task, and the database migration.  
  
@@ -45,11 +46,11 @@ Note: Alternative configuration includes the addition of the blacklight gem to t
 config/blacklight.yml  
 ```Example url: http://127.0.0.1:8983/solr/<Solr_Core_Name> ```
  
-***
 
 ### 4). Test Startup Page 
 Run ‘rails s’ and go to localhost:3000 and check that the page loads without errors 
 Note:  If the blacklight page does not appear, ensure that the Solr service is running.  
+
  
 ### 5). PostgreSQL Installation  ###
 #### Install and run postgresql using homebrew: ####
@@ -61,8 +62,7 @@ Note:  If the blacklight page does not appear, ensure that the Solr service is r
  
 ### 6). Valkyrie Installation  ###
 Add this line to your application's Gemfile: <br/>
-```gem ‘valkyrie’ ```
-<br/>
+```gem ‘valkyrie’ ```\
 And then execute: 
-```bundle &&
-bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate ```
+1. ```bundle```
+1. ```bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate```
