@@ -52,7 +52,7 @@ Run ‘rails s’ and go to localhost:3000 and check that the page loads without
 Note:  If the blacklight page does not appear, ensure that the Solr service is running.  
  
 ### 5). PostgreSQL Installation  ###
-#### Install postgresql using homebrew: ####
+#### Install and run postgresql using homebrew: ####
 > 1. Type ```brew install postgresql``` into the terminal 
 > 1. To start postgresql: 
 > 1. type ```brew services start postgresql```
