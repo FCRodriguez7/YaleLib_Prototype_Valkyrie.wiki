@@ -60,7 +60,7 @@ Install postgresql using homebrew:
 > 1. To stop postgresql:
 > 1. Type ```brew services```
  
-###6). Valkyrie Installation  ###
+### 6). Valkyrie Installation  ###
 Add this line to your application's Gemfile: <br/>
 ```gem ‘valkyrie’ ```
 <br/>
