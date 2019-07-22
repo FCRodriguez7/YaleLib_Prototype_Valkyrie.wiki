@@ -4,8 +4,7 @@ Welcome to the YaleLib_Prototype_Valkyrie wiki!
  
 ## Dependency Versions 
 1. Ruby 2.5+ 
-1. Rails 5.1 - 5.2.3  
-1. 6+ does not work 
+1. Rails 5.1 - 5.2.3  (6+ does not work with Blacklight) 
 1. Bundler 1.16+ 
 1. Java SE Runtime Environment 1.8+ 
 1. Postgresql 11.3 
@@ -53,7 +52,7 @@ Run ‘rails s’ and go to localhost:3000 and check that the page loads without
 Note:  If the blacklight page does not appear, ensure that the Solr service is running.  
  
 ### 5). PostgreSQL Installation  ###
-Install postgresql using homebrew:  
+####Install postgresql using homebrew: ####
 > 1. Type ```brew install postgresql``` into the terminal 
 > 1. To start postgresql: 
 > 1. type ```brew services start postgresql```
