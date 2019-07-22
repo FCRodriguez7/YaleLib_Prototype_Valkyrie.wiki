@@ -59,10 +59,38 @@ Note:  If the blacklight page does not appear, ensure that the Solr service is r
 > 1. type ```brew services start postgresql```
 > 1. To stop postgresql:
 > 1. Type ```brew services```
+#### Connect postgresql to Rails application ####
+Go to ```config/database.yml``` change adapter from ```sqlite3``` to ```postgresql```
+
+There are three lines that have similar syntax to ```db/<environment_region>.sqlite3```. Remove ```db/``` and  ```.sqlite3``` from those three lines.
  
-### 6). Valkyrie Installation  ###
+### 6). Valkyrie ###
+#### Installation #####
 Add this line to your application's Gemfile: <br/>
 ```gem ‘valkyrie’ ```\
 And then execute: 
 1. ```bundle```
 1. ```bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate```
+#### Creating and Loading Valkyrie Objects ####
+In terminal type: 
+
+``` rails c ```
+```ruby
+# initialize a metadata adapter 
+  adapter = Valkyrie::MetadataAdapter.find(:postgres) 
+
+# create an object 
+  object1 = ModelName.new field1: 'xxx', field2: 'xxx' 
+  object1 = adapter.persister.save(resource: object1) 
+
+# load an object from the database 
+  object2 = adapter.query_service.find_by(id: object1.id) 
+
+# load all objects 
+   objects = adapter.query_service.find_all 
+
+# load all MyModel objects 
+  Valkyrie.config.metadata_adapter.query_service.find_all_of_model(model: ModelName) 
+```
+
+ 
