@@ -24,41 +24,46 @@ In the solr-7.7.1/ folder
 ### 2). Install Blacklight 
 #### Conventional Configuration 
 1. Create new rails project ‘rails new <project_name>. 
-1. Add Blacklight to the Gemfile  “gem ‘blacklight’” 
-1. Run ‘bundle install’ 
-1. Use ‘rails generate blacklight:install --devise --marc --solr_version=7.7.1 (run rails generate blacklight:install  --solr_version=7.7.1) 
-1. ‘rails db:migrate’ 
+1. Add Blacklight to the Gemfile  ```ruby
+gem ‘blacklight’``` 
+1. Run ```bundle install``` 
+1. Use ```rails generate blacklight:install --marc --solr_version=7.7.1``` (run ```rails generate blacklight:install  --solr_version=7.7.1```) 
+1. ```rails db:migrate```
 1. Change the database name in the database.yml. 
 > E.g. development db for development enviroment 
 
-1. Run: bin/rails db:migrate RAILS_ENV=development 
+1. Run: ```bin/rails db:migrate RAILS_ENV=development ```
  
 OR 
 
 #### Alternative Configuration 
 ‘rails new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb' 
-Use ‘rails generate blacklight:install --devise --marc --solr_version=7.7.1 
+Use ‘rails generate blacklight:install --marc --solr_version=7.7.1 
  
 Note: Alternative configuration includes the addition of the blacklight gem to the Gemfile,  the generation of the rake task, and the database migration.  
  
 ### 3). Add solr url to the file: 
 config/blacklight.yml  
-> Example url: http://127.0.0.1:8983/solr/<Solr_Core_Name> 
+```Example url: http://127.0.0.1:8983/solr/<Solr_Core_Name> ```
  
+***
+
 ### 4). Test Startup Page 
 Run ‘rails s’ and go to localhost:3000 and check that the page loads without errors 
 Note:  If the blacklight page does not appear, ensure that the Solr service is running.  
  
-PostgreSQL Installation 
-Install postgresql using homebrew 
-Type ‘brew install postgresql’ into the terminal 
+### 5). PostgreSQL Installation  ###
+Install postgresql using homebrew:  
+> 1. Type ```brew install postgresql``` into the terminal 
+> 1. To start postgresql: 
+> 1. type ```brew services start postgresql```
+> 1. To stop postgresql:
+> 1. Type ```brew services```
  
-Valkyrie  
-Add this line to your application's Gemfile: 
-”gem ‘valkyrie’ ” 
+###6). Valkyrie Installation  ###
+Add this line to your application's Gemfile: <br/>
+```gem ‘valkyrie’ ```
+<br/>
 And then execute: 
-$bundle  
-bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate 
- 
- 
- 
+```bundle  
+bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate ```
