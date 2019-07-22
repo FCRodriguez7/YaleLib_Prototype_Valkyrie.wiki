@@ -43,7 +43,7 @@ Note: Alternative configuration includes the addition of the blacklight gem to t
  
 ### 3). Add solr url to the file: 
 config/blacklight.yml  
-Example url: http://127.0.0.1:8983/solr/<Solr_Core_Name> 
+> Example url: http://127.0.0.1:8983/solr/<Solr_Core_Name> 
  
 ### 4). Test Startup Page 
 Run ‘rails s’ and go to localhost:3000 and check that the page loads without errors 
