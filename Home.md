@@ -1,0 +1,64 @@
+Welcome to the YaleLib_Prototype_Valkyrie wiki!
+
+# NextGen Digital Collection – Setup 
+ 
+## Dependency Versions 
+1. Ruby 2.5+ 
+1. Rails 5.1 - 5.2.3  
+1. 6+ does not work 
+1. Bundler 1.16+ 
+1. Java SE Runtime Environment 1.8+ 
+1. Postgresql 11.3 
+ 
+## Blacklight Installation 
+### 1). Setup Solr 
+Solr = 7.7.1 ; https://archive.apache.org/dist/lucene/solr/7.7.1/ 
+Solr core name= Valkyrie 
+In the solr-7.7.1/ folder  
+
+> 1.  Start the server by using ‘bin/solr start’. 
+> 1.  Stop by using ‘bin/solr stop’. 
+> 1.  Create a core by using ‘bin/solr create –c <solr_core_name>’. 
+> 1.  The solr server must be on to create the solr core. 
+
+### 2). Install Blacklight 
+#### Conventional Configuration 
+1. Create new rails project ‘rails new <project_name>. 
+1. Add Blacklight to the Gemfile  “gem ‘blacklight’” 
+1. Run ‘bundle install’ 
+1. Use ‘rails generate blacklight:install --devise --marc --solr_version=7.7.1 (run rails generate blacklight:install  --solr_version=7.7.1) 
+1. ‘rails db:migrate’ 
+1. Change the database name in the database.yml. 
+> E.g. development db for development enviroment 
+
+1. Run: bin/rails db:migrate RAILS_ENV=development 
+ 
+OR 
+
+Alternative Configuration 
+‘rails new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb' 
+Use ‘rails generate blacklight:install --devise --marc --solr_version=7.7.1 
+ 
+Note: Alternative configuration includes the addition of the blacklight gem to the Gemfile,  the generation of the rake task, and the database migration.  
+ 
+### 3). Add solr url to the file: 
+config/blacklight.yml  
+Example url: http://127.0.0.1:8983/solr/<Solr_Core_Name> 
+ 
+### 4). Test Startup Page 
+Run ‘rails s’ and go to localhost:3000 and check that the page loads without errors 
+Note:  If the blacklight page does not appear, ensure that the Solr service is running.  
+ 
+PostgreSQL Installation 
+Install postgresql using homebrew 
+Type ‘brew install postgresql’ into the terminal 
+ 
+Valkyrie  
+Add this line to your application's Gemfile: 
+”gem ‘valkyrie’ ” 
+And then execute: 
+$bundle  
+bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate 
+ 
+ 
+ 
