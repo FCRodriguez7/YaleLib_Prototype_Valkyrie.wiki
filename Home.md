@@ -65,5 +65,5 @@ Add this line to your application's Gemfile: <br/>
 ```gem ‘valkyrie’ ```
 <br/>
 And then execute: 
-```bundle``` 
-```bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate ```
+```bundle &&
+bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate ```
