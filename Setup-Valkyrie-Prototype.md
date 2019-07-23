@@ -105,4 +105,10 @@ In terminal type:
   Valkyrie.config.metadata_adapter.query_service.find_all_of_model(model: ModelName) 
 ```
 
+Add in Valkyrie.yaml explanation (Eric)
+
+Add in initalizer > Valkyrie.rb explanation (Maggie)
  
+Add in explanation about drapers (Eric)
+
+Add in explanation of decorators (Frederick)
