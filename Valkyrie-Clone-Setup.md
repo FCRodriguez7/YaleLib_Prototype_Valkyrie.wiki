@@ -8,4 +8,6 @@ bundle install
 start Solr service
 
 rails db:create 
+
 rails db:migrate
+
