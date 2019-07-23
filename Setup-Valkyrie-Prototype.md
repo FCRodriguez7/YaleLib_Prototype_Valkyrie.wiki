@@ -68,6 +68,23 @@ And then execute:
 1. ```bundle```
 1. ```bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate```
 
+#### Configure Adapters ####
+The code in `config/valkyrie.yml' defines which metadata and storage adapter valkyrie uses in each environment.
+The following code, is what is that file:
+```ruby
+development:
+  metadata_adapter: postgres
+  storage_adapter: disk
+
+test:
+  metadata_adapter: memory
+  storage_adapter: memory
+
+production:
+  metadata_adapter: memory
+  storage_adapter: memory 
+```
+
 #### Work Types Generator ##### 
 
 To create a custom Valkyrie model in your application, you can use the Rails generator. For example, to generate a model named FooBar with an unordered title field and an ordered member_ids field:
@@ -99,12 +116,16 @@ In terminal type:
 # load all MyModel objects 
   Valkyrie.config.metadata_adapter.query_service.find_all_of_model(model: ModelName) 
 ```
+#### Draper Information ####
+Draper is a library used by Valkyrie for decorations. Decorations are used to implement presentation logic without having to implement that logic inside a model.
 
+# TODO
 Add in Valkyrie.yaml explanation (Eric)
 
 Add in initalizer > Valkyrie.rb explanation (Maggie)
  * add [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) to config/initializers
  
 Add in explanation about drapers (Eric)
+
 
 Add in explanation of decorators (Frederick)
