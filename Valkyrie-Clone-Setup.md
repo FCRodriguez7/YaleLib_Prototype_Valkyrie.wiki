@@ -1,8 +1,9 @@
-### Pre-requisite for running Valkyrie using the Git clone.
-> Installation of Solr and PostgreSQL
+### Pre-requisites ###
+1. Solr
+2. Postgresql
+> add links to text when available
 
-footnote installing solr and postgresql pre-requisite 
-
+### Installation by Cloning ###
 1. Clone the Repository
 1. `git clone git@github.com:FCRodriguez7/YaleLib_Prototype_Valkyrie.git`
 1. `bundle install`
