@@ -22,7 +22,7 @@ In the `solr-7.7.1/` directory:
 
 ### 2). Install Blacklight 
 #### Conventional Configuration 
-1. Create new rails project ‘rails new <project_name>. 
+1. Create new rails project ‘rails new <project_name> -d postgresql` 
 1. Add Blacklight to the Gemfile  ```ruby
 gem ‘blacklight’``` 
 1. Run ```bundle install``` 
@@ -36,7 +36,7 @@ gem ‘blacklight’```
 ***
 
 #### Alternative Configuration 
-```rails new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb``` 
+```rails new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb -d postgresql``` 
 <br/>
 ```rails generate blacklight:install --solr_version=7.7.1 ```
  
@@ -54,17 +54,12 @@ Note:  If the blacklight page does not appear, ensure that the Solr service is r
  
 ### 5). PostgreSQL Installation  ###
 #### Install and run postgresql using homebrew: ####
-1. Add `gem 'pg'` to the Gemfile
 1. Type ```brew install postgresql``` into the terminal 
 1. To start postgresql:
        ```brew services start postgresql```
 1. To stop postgresql:
        ```brew services stop postgresql```
-#### Connect postgresql to Rails application ####
-Go to ```config/database.yml``` change adapter from ```sqlite3``` to ```postgresql```
 
-There are three lines that have similar syntax to ```db/<environment_region>.sqlite3```. Remove ```db/``` and  ```.sqlite3``` from those three lines.
- 
 ### 6). Valkyrie ###
 #### Installation #####
 To your application's Gemfile add this line: <br/>
