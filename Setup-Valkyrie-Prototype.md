@@ -89,7 +89,7 @@ The code in the [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
 
 More information: 
   * [Combining Persistence & Indexing](https://github.com/samvera/valkyrie/wiki/Combining-Persistence-&-Indexing)
-  * [see sample initializer](https://github.com/samvera/valkyrie)
+  * [Sample initializer](https://github.com/samvera/valkyrie)
 (will add more explanation)
 
 #### Work Types Generator ##### 
@@ -132,10 +132,5 @@ Decorators are the ideal place to:
 * Mark up attributes with a little semantic HTML, like turning a url field into a hyperlink
 > More information: https://github.com/drapergem/draper
 
-# TODO
-
-Add in initalizer > Valkyrie.rb explanation (Maggie)
- * add [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) to config/initializers
- 
 
 Add in explanation of decorators (Frederick)
