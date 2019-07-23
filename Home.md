@@ -12,13 +12,13 @@ Welcome to the YaleLib_Prototype_Valkyrie wiki!
 ## Blacklight Installation 
 ### 1). Setup Solr 
 Solr = 7.7.1 ; https://archive.apache.org/dist/lucene/solr/7.7.1/
-Solr core name= Valkyrie\
-In the solr-7.7.1/ folder  
+Solr core name= Valkyrie \
+In the `solr-7.7.1/` directory:
 
-> 1.  Start the server by using ‘bin/solr start’. 
-> 1.  Stop by using ‘bin/solr stop’. 
-> 1.  Create a core by using ‘bin/solr create –c <solr_core_name>’. 
-> 1.  The solr server must be on to create the solr core. 
+1.  Start the server by using ```bin/solr start```
+1.  Stop by using ```bin/solr stop```. 
+1.  Create a core by using ```bin/solr create –c <solr_core_name>```. 
+1.  The solr server must be on to create the solr core. 
 
 ### 2). Install Blacklight 
 #### Conventional Configuration 
@@ -54,11 +54,11 @@ Note:  If the blacklight page does not appear, ensure that the Solr service is r
  
 ### 5). PostgreSQL Installation  ###
 #### Install and run postgresql using homebrew: ####
-> 1. Type ```brew install postgresql``` into the terminal 
-> 1. To start postgresql: 
-> 1. type ```brew services start postgresql```
-> 1. To stop postgresql:
-> 1. Type ```brew services```
+1. Type ```brew install postgresql``` into the terminal 
+1. To start postgresql:
+       ```brew services start postgresql```
+1. To stop postgresql:
+       ```brew services```
 #### Connect postgresql to Rails application ####
 Go to ```config/database.yml``` change adapter from ```sqlite3``` to ```postgresql```
 
