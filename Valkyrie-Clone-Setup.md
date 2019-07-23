@@ -1,1 +1,2 @@
-test 
+Clone the Repository:
+`git clone `
