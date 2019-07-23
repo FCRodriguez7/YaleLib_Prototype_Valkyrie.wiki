@@ -26,7 +26,7 @@ In the `solr-7.7.1/` directory:
 1. Add Blacklight to the Gemfile  ```ruby
 gem ‘blacklight’``` 
 1. Run ```bundle install``` 
-1. Use ```rails generate blacklight:install --marc --solr_version=7.7.1``` (run ```rails generate blacklight:install  --solr_version=7.7.1```) 
+1. Use ```rails generate blacklight:install --solr_version=7.7.1``` 
 1. ```rails db:migrate```
 1. Change the database name in the database.yml. 
 > E.g. development db for development enviroment 
@@ -38,7 +38,7 @@ gem ‘blacklight’```
 #### Alternative Configuration 
 ```rails new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb``` 
 <br/>
-```rails generate blacklight:install --marc --solr_version=7.7.1 ```
+```rails generate blacklight:install --solr_version=7.7.1 ```
  
 Note: Alternative configuration includes the addition of the blacklight gem to the Gemfile,  the generation of the rake task, and the database migration.  
  
