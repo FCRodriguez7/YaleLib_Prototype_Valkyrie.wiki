@@ -1,4 +1,4 @@
-# 5). PostgreSQL Installation  #
+#  PostgreSQL Installation  #
 ## Install and run postgresql using homebrew: ##
 1. Type ```brew install postgresql``` into the terminal 
 1. To start postgresql:
