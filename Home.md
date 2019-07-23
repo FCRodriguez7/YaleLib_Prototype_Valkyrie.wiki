@@ -66,7 +66,7 @@ There are three lines that have similar syntax to ```db/<environment_region>.sql
  
 ### 6). Valkyrie ###
 #### Installation #####
-Add this line to your application's Gemfile: <br/>
+To your application's Gemfile add this line: <br/>
 ```gem ‘valkyrie’ ```\
 And then execute: 
 1. ```bundle```
