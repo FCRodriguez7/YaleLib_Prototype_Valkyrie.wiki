@@ -69,7 +69,7 @@ And then execute:
 1. ```bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate```
 
 #### Configure Adapters ####
-The code in `config/valkyrie.yml' defines which metadata and storage adapter valkyrie uses in each environment.
+The code in `config/valkyrie.yml` defines which metadata and storage adapter valkyrie uses in each environment.
 The following code, is what is that file:
 ```ruby
 development:
@@ -120,12 +120,9 @@ In terminal type:
 Draper is a library used by Valkyrie for decorations. Decorations are used to implement presentation logic without having to implement that logic inside a model.
 
 # TODO
-Add in Valkyrie.yaml explanation (Eric)
 
 Add in initalizer > Valkyrie.rb explanation (Maggie)
  * add [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) to config/initializers
  
-Add in explanation about drapers (Eric)
-
 
 Add in explanation of decorators (Frederick)
