@@ -117,7 +117,13 @@ In terminal type:
   Valkyrie.config.metadata_adapter.query_service.find_all_of_model(model: ModelName) 
 ```
 #### Draper Information ####
-Draper is a library used by Valkyrie for decorations. Decorations are used to implement presentation logic without having to implement that logic inside a model.
+Draper is a library used by Valkyrie for decorations. Decorations are used to implement presentation logic without having to implement that logic inside a model.\
+Decorators are the ideal place to:
+
+* Format complex data for user display
+* Define commonly-used representations of an object, like a `name` method that combines `first_name` and `last_name attributes`
+* Mark up attributes with a little semantic HTML, like turning a url field into a hyperlink
+> More information: https://github.com/drapergem/draper
 
 # TODO
 
