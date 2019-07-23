@@ -84,16 +84,19 @@ production:
   metadata_adapter: memory
   storage_adapter: memory 
 ```
+### Configure an Initializers
+The code in the [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) is the initializer that registers metadata adapters and storage adapters. 
+(will add more explanation)
 
 #### Work Types Generator ##### 
 
 To create a custom Valkyrie model in your application, you can use the Rails generator. For example, to generate a model named FooBar with an unordered title field and an ordered member_ids field:
 
-`rails generate valkyrie:resource FooBar title member_ids:array`
+`rails generate valkyrie: resource FooBar title member_ids:array`
 
 You can namespace your model class by including a slash in the model name:
 
-`rails generate valkyrie:resource Foo/Bar title member_ids:array`
+`rails generate valkyrie: resource Foo/Bar title member_ids:array`
 
 #### Creating and Loading Valkyrie Objects ####
 In terminal type: 
