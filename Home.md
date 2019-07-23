@@ -11,8 +11,8 @@ Welcome to the YaleLib_Prototype_Valkyrie wiki!
  
 ## Blacklight Installation 
 ### 1). Setup Solr 
-Solr = 7.7.1 ; https://archive.apache.org/dist/lucene/solr/7.7.1/ 
-Solr core name= Valkyrie 
+Solr = 7.7.1 ; https://archive.apache.org/dist/lucene/solr/7.7.1/\
+Solr core name= Valkyrie\
 In the solr-7.7.1/ folder  
 
 > 1.  Start the server by using ‘bin/solr start’. 
