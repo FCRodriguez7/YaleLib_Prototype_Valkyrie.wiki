@@ -54,11 +54,12 @@ Note:  If the blacklight page does not appear, ensure that the Solr service is r
  
 ### 5). PostgreSQL Installation  ###
 #### Install and run postgresql using homebrew: ####
+1. Add `gem 'pg'` to the Gemfile
 1. Type ```brew install postgresql``` into the terminal 
 1. To start postgresql:
        ```brew services start postgresql```
 1. To stop postgresql:
-       ```brew services```
+       ```brew services stop postgresql```
 #### Connect postgresql to Rails application ####
 Go to ```config/database.yml``` change adapter from ```sqlite3``` to ```postgresql```
 
