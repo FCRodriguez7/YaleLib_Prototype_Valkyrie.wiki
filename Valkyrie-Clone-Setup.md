@@ -1,7 +1,6 @@
 ### Pre-requisites ###
-1. Solr
-2. Postgresql
-> add links to text when available
+1. [Solr](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/wiki/Setup-Valkyrie-Prototype:-Installing-and-Running-a-Solr-Instance)
+2. [Postgresql](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/wiki/Setup-Valkyrie-Prototype:-Installing-and-Starting-Postgresql-Database)
 
 ### Installation by Cloning ###
 1. Clone the Repository
