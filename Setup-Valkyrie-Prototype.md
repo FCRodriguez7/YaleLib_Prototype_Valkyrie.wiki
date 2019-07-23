@@ -108,6 +108,7 @@ In terminal type:
 Add in Valkyrie.yaml explanation (Eric)
 
 Add in initalizer > Valkyrie.rb explanation (Maggie)
+ * add [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) to config/initializers
  
 Add in explanation about drapers (Eric)
 
