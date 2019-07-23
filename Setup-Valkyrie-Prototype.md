@@ -84,8 +84,9 @@ production:
   metadata_adapter: memory
   storage_adapter: memory 
 ```
-### Configure an Initializers
+### Configure Initializers
 The code in the [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) is the initializer that registers metadata adapters and storage adapters. 
+
 (will add more explanation)
 
 #### Work Types Generator ##### 
