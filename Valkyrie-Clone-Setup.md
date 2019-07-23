@@ -1,5 +1,5 @@
 ### Pre-requisite for running Valkyrie using the Git clone.
-> Installation fo Solr and PostgreSQL are pre-requisite for running Valkyrie using the Git clone. #
+> Installation of Solr and PostgreSQL
 
 footnote installing solr and postgresql pre-requisite 
 
