@@ -86,7 +86,7 @@ production:
 ```
 #### Configure Initializers ####
 The code in the [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) is the initializer that registers metadata adapters and storage adapters. 
-The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) registers three Valkyrie::MetadataAdapter instance for storing metadata: 
+The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) registers three 'Valkyrie::MetadataAdapter' instance for storing metadata: 
 More information: 
   * [Combining Persistence & Indexing](https://github.com/samvera/valkyrie/wiki/Combining-Persistence-&-Indexing)
   * [Sample initializer](https://github.com/samvera/valkyrie)
