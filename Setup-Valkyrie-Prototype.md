@@ -93,19 +93,18 @@ The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
     Valkyrie::Persistence::Postgres::MetadataAdapter.new,
     :postgres
   )
-  ```
+ ```
 
   * :memory which stores metadata in an in-memory cache
    ```Valkyrie::MetadataAdapter.register(
     Valkyrie::Persistence::Memory::MetadataAdapter.new,
     :memory
   )
-  ```
+ ```
 
   * :solr which stores metadata in a Solr Index
 
   ```connection = RSolr.connect :url => 'http://127.0.0.1:8983/solr/valkyrie'
-
   Valkyrie::MetadataAdapter.register(
     Valkyrie::Persistence::Solr::MetadataAdapter.new(
       connection: connection,
@@ -127,7 +126,7 @@ The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
     ),
     :my_composite_persister
   )
-  ```
+ ```
 
 The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) also registers two ```Valkyrie::StorageAdapter``` instance: 
   * :memory which stores files in an in-memory cache
