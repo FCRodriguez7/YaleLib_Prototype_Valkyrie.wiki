@@ -132,7 +132,7 @@ The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
 More information: 
   * [Combining Persistence & Indexing](https://github.com/samvera/valkyrie/wiki/Combining-Persistence-&-Indexing)
   * [Sample initializer](https://github.com/samvera/valkyrie)
-(will add more explanation)
+
 
 #### Work Types Generator ##### 
 
