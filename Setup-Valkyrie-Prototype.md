@@ -100,7 +100,7 @@ The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
     :memory
    )
   ```
-  * :solr which stores metadata in a Solr Index in a custom resource_indexer
+  * :solr which stores metadata in a Solr Index in a custom ```resource_indexer```
    ```connection = RSolr.connect :url => 'http://127.0.0.1:8983/solr/valkyrie'
        Valkyrie::MetadataAdapter.register(
        Valkyrie::Persistence::Solr::MetadataAdapter.new(
@@ -124,7 +124,14 @@ The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
       :my_composite_persister
      )
    ```
-
+The CommonSchemaIndexer (app/models/indexers/Common_Schema_Indexer.rb) must provide a #to_solr method:
+   ```def to_solr
+      return {} unless decorated_resource.try(:human_readable_type)
+      {
+       xxx_ssi: decorated_resource.xxx,
+      }
+    end
+   ```
 The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) also registers two ```Valkyrie::StorageAdapter``` instance: 
   * :memory which stores files in an in-memory cache
   * :disk which stores files on disk
