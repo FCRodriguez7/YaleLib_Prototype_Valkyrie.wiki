@@ -100,7 +100,7 @@ The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
     :memory
    )
   ```
-  * :solr which stores metadata in a Solr Index
+  * :solr which stores metadata in a Solr Index in a custom resource_indexer
    ```connection = RSolr.connect :url => 'http://127.0.0.1:8983/solr/valkyrie'
        Valkyrie::MetadataAdapter.register(
        Valkyrie::Persistence::Solr::MetadataAdapter.new(
