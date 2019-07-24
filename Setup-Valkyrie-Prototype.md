@@ -124,7 +124,7 @@ The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
       :my_composite_persister
      )
    ```
-The CommonSchemaIndexer (app/models/indexers/Common_Schema_Indexer.rb) must provide a #to_solr method:
+The CommonSchemaIndexer (app/models/indexers/Common_Schema_Indexer.rb) must provide a ```to_solr ```method:
    ```def to_solr
       return {} unless decorated_resource.try(:human_readable_type)
       {
@@ -139,6 +139,7 @@ The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
 More information: 
   * [Combining Persistence & Indexing](https://github.com/samvera/valkyrie/wiki/Combining-Persistence-&-Indexing)
   * [Sample initializer](https://github.com/samvera/valkyrie)
+  * [Custom Indexing](https://github.com/samvera/valkyrie/wiki/Custom-Indexing)
 
 
 #### Work Types Generator ##### 
