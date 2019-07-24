@@ -89,12 +89,11 @@ The code in the [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_
 
 The initializer [valkyrie.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/config/initializers/valkyrie.rb) registers three ```Valkyrie::MetadataAdapter``` instance for storing metadata: 
   * :postgres which stores metadata in a PostgreSQL database.
-    ```Valkyrie::MetadataAdapter.register(
+   ```Valkyrie::MetadataAdapter.register(
     Valkyrie::Persistence::Postgres::MetadataAdapter.new,
     :postgres
-    )
-   ```
-
+   )
+  ```
   * :memory which stores metadata in an in-memory cache
    ```Valkyrie::MetadataAdapter.register(
     Valkyrie::Persistence::Memory::MetadataAdapter.new,
