@@ -1,6 +1,7 @@
 # Solr Installation 
 ## 1). Setup Solr 
 Solr = 7.7.1 ; https://archive.apache.org/dist/lucene/solr/7.7.1/
+Download and Install Java JDK: `https://www.java.com/en/download/mac_download.jsp`
 Solr core name= Valkyrie \
 In the `solr-7.7.1/` directory:
 
