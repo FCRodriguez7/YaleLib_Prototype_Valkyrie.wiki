@@ -5,6 +5,7 @@
 gem ‘blacklight’``` 
 1. Run ```bundle install``` 
 1. Use ```rails generate blacklight:install --solr_version=7.7.1``` 
+1. ```rails db:create```
 1. ```rails db:migrate```
  
 ***
