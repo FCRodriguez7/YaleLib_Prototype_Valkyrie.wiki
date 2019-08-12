@@ -1,6 +1,6 @@
 # Blacklight Installation 
 ### Conventional Configuration 
-1. Create new rails project ‘rails new <project_name> -d postgresql` 
+1. Create new rails project `rails new <project_name> -d postgresql`
 1. Add Blacklight to the Gemfile  ```ruby
 gem ‘blacklight’``` 
 1. Run ```bundle install``` 
