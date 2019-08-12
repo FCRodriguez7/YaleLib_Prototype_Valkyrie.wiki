@@ -1,7 +1,7 @@
 # Blacklight Installation 
 ### Conventional Configuration 
 1. Create new rails project `rails new <project_name> -d postgresql`
-1. Add Blacklight to the Gemfile  ```ruby
+1. Add Blacklight to the Gemfile  ```
 gem ‘blacklight’``` 
 1. Run ```bundle install``` 
 1. Use ```rails generate blacklight:install --solr_version=7.7.1``` 
