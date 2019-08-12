@@ -7,9 +7,6 @@ gem ‘blacklight’```
 1. Use ```rails generate blacklight:install --solr_version=7.7.1``` 
 1. ```rails db:migrate```
 1. Change the database name in the database.yml. 
-> E.g. development db for development enviroment 
-
-1. Run: ```bin/rails db:migrate RAILS_ENV=development ```
  
 ***
 
