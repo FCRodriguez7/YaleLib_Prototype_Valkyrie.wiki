@@ -14,3 +14,5 @@ In the `solr-7.7.1/` directory:
 In `config/blacklight.yml` add the url of the solr core.
 ```Example url: http://127.0.0.1:8983/solr/<Solr_Core_Name> ```
  
+## 3). Add schema to solr server
+In `YaleLib_Prototype_Valkyrie/solr`, copy the `conf` folder. Go to your solr server's directory then go to `solr-7.7.1/server/solr/<solr_core_name>` and replace the `conf` folder there with the one from the repository. Restart the server 
