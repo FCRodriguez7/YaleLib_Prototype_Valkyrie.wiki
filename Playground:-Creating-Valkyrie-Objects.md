@@ -1,5 +1,27 @@
-*Saving an Object*
-metadata_adapter = Valkyrie::MetadataAdapter.find(:memory)
+# Creating a Valkyrie Model
+### Work Types Generator ###
+
+To create a custom Valkyrie model in your application, you can use the Rails generator. For example, to generate a model named FooBar with an unordered title field and an ordered member_ids field:
+
+`rails generate valkyrie:resource FooBar title member_ids:array`
+
+You can namespace your model class by including a slash in the model name:
+
+`rails generate valkyrie:resource Foo/Bar title member_ids:array`
+
+# Saving a Valkyrie Object
+### Saving an Object to one backend
+```ruby
+pg_adapter = Valkyrie::MetadataAdapter.find(:postgres) #could be a solr adapter if :solr is used instead of :postgres
 book = Book.new # => #<Book:0x007fe383479988 @id=nil, @title=[], @member_ids=[]>
-book = metadata_adapter.persister.save(resource: book)
-book.id # => #<Valkyrie::ID:0x007fe38353ac78 @id="692ccfd5-414a-42f9-a8d5-c1605e7baef
+book = pg_adapter.persister.save(resource: book)
+```
+
+### Saving an object to multiple backends 
+```ruby
+pg_adapter = Valkyrie::MetadataAdapter.find(:postgres)
+solr_adapter = Valkyrie::MetadataAdapter.find(:solr)
+composite_persister = Valkyrie::Persistence::CompositePersister.new(pg_adapter.persister, solr_adapter.persister)
+book = Book.new
+composite_persister.save(resource: book)
+```
