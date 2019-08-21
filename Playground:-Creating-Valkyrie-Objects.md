@@ -9,6 +9,8 @@ You can namespace your model class by including a slash in the model name:
 
 `rails generate valkyrie:resource Foo/Bar title member_ids:array`
 
+Then generate a decorator for your model.
+`rails generate decorator <NameOfModel>`
 # Saving a Valkyrie Object
 ### Saving an Object to one backend
 ```ruby
