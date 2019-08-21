@@ -13,7 +13,7 @@ mychangeset2 = MyChangeSet.new(ng)
 mychangeset2.valid? #true, since both the title and member_ids fields are valid
 
 mychangeset.changed? #false, the changeset is only aware if itself has been changed.
-mychangeset.validate(title: "newAlen")
+mychangeset.validate #(title: "newAlen")
 mychangeset.changed #{title: => true}
 
 ng.title # Alen
