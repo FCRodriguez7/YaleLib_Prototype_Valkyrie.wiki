@@ -1,5 +1,5 @@
-Dirty Tracking is when modifications of objects are tracked, to avoid making unwanted changes.  
-
+Dirty Tracking avoids making unwanted changes when tracking modifications of objects.
+Changesets allows you to consolidate changes to objects across many sources ,while ensuring those changes are valid.
 
 
 ```ruby
@@ -13,4 +13,8 @@ mychangeset2 = MyChangeSet.new(ng)
 mychangeset2.valid? #true, since both the title and member_ids fields are valid
 
 mychangeset.changed? #false, the changeset is only aware if itself has been changed.
+mychangeset.validate(title: "newAlen")
+mychangeset.changed #{title: => true}
+
+ng.title # Alen
 ```
