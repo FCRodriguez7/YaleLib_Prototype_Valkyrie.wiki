@@ -17,4 +17,7 @@ mychangeset.validate(title: "newAlen")
 mychangeset.changed #{title: => true}
 
 ng.title # Alen
+
+mychangeset.sync
+ng.title # newAlen
 ```
