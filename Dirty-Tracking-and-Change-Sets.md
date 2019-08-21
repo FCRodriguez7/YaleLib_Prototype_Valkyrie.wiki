@@ -1,5 +1,4 @@
-Dirty Tracking avoids making unwanted changes when tracking modifications of objects.
-Changesets allows you to consolidate changes to objects across many sources ,while ensuring those changes are valid.
+Dirty Tracking avoids making unwanted changes when tracking modifications of objects. Changesets allow the consolidation of changes to objects across many sources while ensuring those changes are valid.
 
 
 ```ruby
