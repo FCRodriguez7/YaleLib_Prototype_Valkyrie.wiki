@@ -11,15 +11,15 @@ You can namespace your model class by including a slash in the model name:
 
 Then generate a decorator for your model.
 `rails generate decorator <NameOfModel>`
-# Saving a Valkyrie Object
-### Saving an Object to one backend
+# Persisting a Valkyrie Object
+### Persist an Object to one backend
 ```ruby
 pg_adapter = Valkyrie::MetadataAdapter.find(:postgres) #could be a solr adapter if :solr is used instead of :postgres
 book = Book.new # => #<Book:0x007fe383479988 @id=nil, @title=[], @member_ids=[]>
 book = pg_adapter.persister.save(resource: book)
 ```
 
-### Saving an object to multiple backends 
+### Persist an object to multiple backends 
 ```ruby
 pg_adapter = Valkyrie::MetadataAdapter.find(:postgres)
 solr_adapter = Valkyrie::MetadataAdapter.find(:solr)
