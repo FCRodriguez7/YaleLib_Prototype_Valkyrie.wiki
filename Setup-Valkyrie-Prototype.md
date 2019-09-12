@@ -9,15 +9,8 @@ Welcome to the YaleLib_Prototype_Valkyrie wiki!
 1. Java SE Runtime Environment 1.8+ 
 1. Postgresql 11.3 
  
-### 5). PostgreSQL Installation  ###
-#### Install and run postgresql using homebrew: ####
-1. Type ```brew install postgresql``` into the terminal 
-1. To start postgresql:
-       ```brew services start postgresql```
-1. To stop postgresql:
-       ```brew services stop postgresql```
 
-### 6). Valkyrie ###
+### 1. Valkyrie ###
 #### Installation #####
 To your application's Gemfile add this line: <br/>
 ```gem ‘valkyrie’ ```\
