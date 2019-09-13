@@ -8,5 +8,5 @@ Welcome to the YaleLib_Prototype_Valkyrie wiki!
 
 ### II. Playground
 1. [Dirty Tracking and ChangeSets]()
-1. [Creation of Valkyrie Models]()
-1. [Valkyrie Objects Persister]()
+1. [Creation of Valkyrie Models](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/wiki/Playground:-Creating-Valkyrie-Objects)
+1. [Valkyrie Objects Persister](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/wiki/Playground:-Creating-Valkyrie-Objects)
