@@ -3,6 +3,14 @@
 1. Ruby 2.5+ 
 1. Rails 5.1 - 5.2.3  (6+ does not work with Blacklight) 
 1. Bundler 1.16+ 
+
+If you don't have ruby installed:
+   1. `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+   1. `brew install rbenv`
+   1. Do the additional commands that is printed after rbenv is installed
+   1. `rbenv install 2.5.3`
+   1. `rbenv global 2.5.3`
+
  
 ### Conventional Configuration 
 1. Create new rails project `rails new <project_name> -d postgresql`
