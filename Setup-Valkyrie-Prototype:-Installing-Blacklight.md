@@ -10,7 +10,8 @@ If you don't have ruby installed:
    1. Do the additional commands that is printed after rbenv is installed
    1. `rbenv install 2.5.3`
    1. `rbenv global 2.5.3`
-
+   1. `gem install rails -v 5.2.3`
+   1. `gem install bundler`
  
 ### Conventional Configuration 
 1. Create new rails project `rails new <project_name> -d postgresql`
@@ -18,9 +19,6 @@ If you don't have ruby installed:
 gem ‘blacklight’``` 
 1. Run ```bundle install``` 
 1. Use ```rails generate blacklight:install --solr_version=7.7.1``` 
-1. ```rails db:create```
-1. ```rails db:migrate```
- 
 ***
 
 ### Alternative Configuration 
