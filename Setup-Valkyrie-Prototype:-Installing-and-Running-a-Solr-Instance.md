@@ -1,6 +1,7 @@
 # Solr Installation 
 ## Dependency
 * Java SE Runtime Environment 1.8+ 
+> To check run `java -version` in the terminal
 
 
 ## 1). Setup Solr 
