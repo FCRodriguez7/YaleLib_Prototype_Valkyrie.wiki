@@ -14,7 +14,7 @@ Then generate a decorator for your model.
 
 Move that decorator from `app/models/decorators` to `app/models`
 
-Check config/initializers/valkyrie.rb for 
+If you recieve an error message attempting to decorate an object check config/initializers/valkyrie.rb for 
 `connection = RSolr.connect :url => 'http://127.0.0.1:8983/solr/< Core_Name >'`
 
 # Persisting a Valkyrie Object
