@@ -16,7 +16,7 @@ Extract the Solr distribution
 Solr core name= Valkyrie \
 In the `solr-7.7.1/` directory:
 
-Before starting Solr,  check if another Solr instance is running on the localhost: ```ps ax | grep solr```
+Before starting Solr,  check if another Solr instance is running on the localhost:8983: ```lsof -wni tcp:8983```
 
 1.  Start the server by using ```bin/solr start```
 1.  Stop by using ```bin/solr stop```. 
