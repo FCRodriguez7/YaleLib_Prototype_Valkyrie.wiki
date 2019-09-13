@@ -66,7 +66,8 @@ The initializer [config/initializers/valkyrie.rb](https://github.com/FCRodriguez
      )
    ```
 The [CommonSchemaIndexer](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/app/models/indexers/common_schema_indexer.rb)(app/models/indexers/Common_Schema_Indexer.rb) must provide a ```to_solr ```method:
-   ```def to_solr
+   ```ruby
+def to_solr
       return {} unless decorated_resource.try(:human_readable_type)
       {
        xxx_ssi: decorated_resource.xxx,
