@@ -6,3 +6,8 @@
        ```brew services start postgresql```
 1. To stop postgresql:
        ```brew services stop postgresql```
+
+## Go back to the project directory with postgresql on
+1. ```rails db:create```
+1. ```rails db:migrate```
+ 
