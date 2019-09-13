@@ -11,7 +11,7 @@ Download and Install Java JDK: `https://jdk.java.net`
 - solr-7.7.1.zip for Microsoft Windows systems
 
 Extract the Solr distribution
-  - `tar zxf solr-7.7.1.tgz`
+  - `tar zxvf solr-7.7.1.tgz`
 
 Solr core name= Valkyrie \
 In the `solr-7.7.1/` directory:
