@@ -6,6 +6,12 @@
 ## 1). Setup Solr 
 Solr = 7.7.1 : https://archive.apache.org/dist/lucene/solr/7.7.1/ \
 Download and Install Java JDK: `https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html` \
+- solr-7.7.1.tgz for Linux/Unix/OSX systems 
+- solr-7.7.1.zip for Microsoft Windows systems
+
+Extract the Solr distribution
+  - tar zxf solr-7.7.1.tgz
+
 Solr core name= Valkyrie \
 In the `solr-7.7.1/` directory:
 
