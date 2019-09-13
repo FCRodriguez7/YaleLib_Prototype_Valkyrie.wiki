@@ -6,7 +6,7 @@
 
 ## 1). Setup Solr 
 Solr = 7.7.1 : https://archive.apache.org/dist/lucene/solr/7.7.1/ \
-Download and Install Java JDK: `https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html` 
+Download and Install Java JDK: `https://jdk.java.net` 
 - solr-7.7.1.tgz for Linux/Unix/OSX systems 
 - solr-7.7.1.zip for Microsoft Windows systems
 
@@ -28,4 +28,3 @@ In `config/blacklight.yml` add the url of the solr core.
 ## 3). Add schema to solr server
 In `YaleLib_Prototype_Valkyrie/solr`, copy the `conf` folder. Go to your solr server's directory then go to `solr-7.7.1/server/solr/<solr_core_name>` and replace the `conf` folder there with the one from the repository. Restart the server using `bin/solr restart`.
 > Note: Confirm `solr-7.7.1/server/solr/<solr_core_name>` contains folders called `conf`, `data`, and a file named `core.property` .
-
