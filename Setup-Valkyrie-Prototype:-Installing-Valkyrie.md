@@ -1,12 +1,14 @@
 ### Valkyrie ###
 #### Installation #####
 To your application's Gemfile add this line: <br/>
-```gem ‘valkyrie’ ```\
+```gem ‘valkyrie’ ```
 And then execute: 
 1. ```bundle```
 1. ```bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate```
 
 #### Configure Adapters ####
+Create the following files: `config/valkyrie.yml` `config/initializers/valkyrie.rb`
+and `app/models/indexers/common_schema_indexer.rb`
 The code in `config/valkyrie.yml` defines which metadata and storage adapter valkyrie uses in each environment.
 The following code, is what is that file:
 ```ruby
@@ -63,7 +65,7 @@ The initializer [config/initializers/valkyrie.rb](https://github.com/FCRodriguez
       :my_composite_persister
      )
    ```
-The [CommonShemaIndexer](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/app/models/indexers/common_schema_indexer.rb)(app/models/indexers/Common_Schema_Indexer.rb) must provide a ```to_solr ```method:
+The [CommonSchemaIndexer](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/app/models/indexers/common_schema_indexer.rb)(app/models/indexers/Common_Schema_Indexer.rb) must provide a ```to_solr ```method:
    ```def to_solr
       return {} unless decorated_resource.try(:human_readable_type)
       {
