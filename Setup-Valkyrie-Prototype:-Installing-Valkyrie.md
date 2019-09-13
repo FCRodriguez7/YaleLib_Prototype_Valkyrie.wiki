@@ -66,7 +66,7 @@ The initializer [config/initializers/valkyrie.rb](https://github.com/FCRodriguez
      )
    ```
 
-**Add** ```for connection = RSolr.connect :url => 'http://127.0.0.1:8983/solr/< Core_Name >'``` **to config/initializers/valkyrie.rb  **
+**Add** ```for connection = RSolr.connect :url => 'http://127.0.0.1:8983/solr/< Core_Name >'``` **to config/initializers/valkyrie.rb**
 
 The [CommonSchemaIndexer](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/master/app/models/indexers/common_schema_indexer.rb)(app/models/indexers/Common_Schema_Indexer.rb) must provide a ```to_solr ```method:
    ```ruby
