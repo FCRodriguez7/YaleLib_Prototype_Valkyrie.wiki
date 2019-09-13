@@ -15,7 +15,7 @@ If you don't have ruby installed:
    1. `gem install bundler`
  
 ### Conventional Configuration 
-1. Create new rails project `rails new <project_name> -d postgresql`
+1. Create new rails project `rails _5.2.3_ new <project_name> -d postgresql`
 1. Add Blacklight to the Gemfile  ```
 gem ‘blacklight’``` 
 1. Run ```bundle install``` 
@@ -23,7 +23,7 @@ gem ‘blacklight’```
 ***
 
 ### Alternative Configuration 
-```rails new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb -d postgresql``` 
+```rails _5.2.3_ new <project-name> -m https://raw.github.com/projectblacklight/blacklight/master/template.demo.rb -d postgresql``` 
 <br/>
 ```rails generate blacklight:install --solr_version=7.7.1 ```
  
