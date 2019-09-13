@@ -16,12 +16,12 @@ Extract the Solr distribution
 Solr core name= Valkyrie \
 In the `solr-7.7.1/` directory:
 
-Before starting Solr,  check if another Solr instance is running on the localhost:8983: ```lsof -wni tcp:8983```
+Before starting Solr,  check if another Solr instance is running on the localhost: ```ps ax | grep solr```
 
 1.  Start the server by using ```bin/solr start```
 1.  Stop by using ```bin/solr stop```. 
-1.  Create a core by using ```bin/solr create –c <solr_core_name>```. (Note: Blacklight expects core name `blacklight-core` so that's a good default name. Also keep in mind Solr has to be running to create core.)
-1.  The solr server must be on to create the solr core. 
+1.  Create a core by using ```bin/solr create –c <solr_core_name>```.
+1.  The solr server must be started to create the solr core. Also note Blacklight's default core name is `blacklight-core` so that's a good name to start.
 
 ## 2). Add solr url to the file: 
 In `config/blacklight.yml` add the url of the solr core.
