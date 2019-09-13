@@ -11,6 +11,7 @@ You can namespace your model class by including a slash in the model name:
 
 Then generate a decorator for your model.
 `rails generate decorator <NameOfModel>`
+
 Move that decorator from `app/models/decorators` to `app/models`
 
 Af
