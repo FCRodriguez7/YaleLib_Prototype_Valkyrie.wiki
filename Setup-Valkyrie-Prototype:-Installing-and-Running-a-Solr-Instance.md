@@ -20,7 +20,7 @@ Before starting Solr,  check if another Solr instance is running on the localhos
 
 1.  Start the server by using ```bin/solr start```
 1.  Stop by using ```bin/solr stop```. 
-1.  Create a core by using ```bin/solr create –c <solr_core_name>```. 
+1.  Create a core by using ```bin/solr create –c <solr_core_name>```. (Note: Blacklight expects core name `blacklight-core` so that's a good default name. Also keep in mind Solr has to be running to create core.)
 1.  The solr server must be on to create the solr core. 
 
 ## 2). Add solr url to the file: 
