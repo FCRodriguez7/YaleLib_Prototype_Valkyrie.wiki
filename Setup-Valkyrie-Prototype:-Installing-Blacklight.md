@@ -3,6 +3,7 @@
 1. Ruby 2.5+ 
 1. Rails 5.1 - 5.2.3  (6+ does not work with Blacklight) 
 1. Bundler 1.16+ 
+1. Installation of Postgres 11.3
 
 If you don't have ruby installed:
    1. `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
