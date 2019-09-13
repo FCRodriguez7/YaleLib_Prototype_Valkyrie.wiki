@@ -3,6 +3,7 @@
 * Java SE Runtime Environment 1.8+ 
 > To check run `java -version` in the terminal
 
+NOTES add JDK installation
 
 ## 1). Setup Solr 
 Solr = 7.7.1 : https://archive.apache.org/dist/lucene/solr/7.7.1/ \
