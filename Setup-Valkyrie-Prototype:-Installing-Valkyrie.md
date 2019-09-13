@@ -3,7 +3,7 @@
 To your application's Gemfile add this line: <br/>
 ```gem ‘valkyrie’ ```
 And then execute: 
-1. ```bundle install```
+1. ```bundle```
 1. ```bin/rails valkyrie_engine:install:migrations && bin/rails db:migrate```
 
 #### Configure Adapters ####
