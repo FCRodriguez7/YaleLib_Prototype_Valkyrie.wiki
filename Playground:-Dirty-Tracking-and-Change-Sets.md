@@ -19,4 +19,10 @@ ng.title # Alen
 
 mychangeset.sync
 ng.title # newAlen
+
+change_set_persister = ChangeSetPersister.new(
+  metadata_adapter: Valkyrie.config.metadata_adapter,
+  storage_adapter: Valkyrie.config.storage_adapter
+)
+updated_resource = change_set_persister.save(change_set: mychangeset)
 ```
