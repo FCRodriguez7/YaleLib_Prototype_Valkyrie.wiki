@@ -29,13 +29,13 @@ mychangeset2 = MapChangeSet.new(map_object)
 mychangeset2.valid? #true, since both the title and member_ids fields are valid
 
 mychangeset.changed? #false, the changeset is only aware if itself has been changed.
-mychangeset.validate #(title: "Alen redux")
+mychangeset.validate(title: "Alen redux")
 mychangeset.changed #{title: => true}
 
 map_object.title # Alen
 
 mychangeset.sync #applies changes from map_object to the change set
-map_object.title("Alen redux")
+map_object.title# Alen redux"
 
 change_set_persister = ChangeSetPersister.new(
   metadata_adapter: Valkyrie.config.metadata_adapter,
