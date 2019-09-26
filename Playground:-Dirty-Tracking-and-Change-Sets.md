@@ -16,6 +16,14 @@ class MapChangeSet < Valkyrie::ChangeSet
 end
 
 ```
+## Mandatory Reset for Spring
+In the terminal at the project directory
+```
+spring stop
+spring binstub --all
+spring start
+```
+> This is so the ChangeSetPersister can be used
 ## Testing
 In `rails c`
 ```ruby
@@ -45,4 +53,4 @@ change_set_persister = ChangeSetPersister.new(
 )
 updated_resource = change_set_persister.save(change_set: mychangeset)
 ```
-> Does not work inside rails c. Next steps would be to insert this into a controller and manipulate the object and persist a changeset in it.
+
