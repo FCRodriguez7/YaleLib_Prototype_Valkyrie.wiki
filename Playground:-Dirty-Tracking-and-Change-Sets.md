@@ -2,7 +2,7 @@
 Dirty Tracking avoids unwanted changes when tracking modifications of objects. Changesets allow the consolidation of object changes across many sources to ensure these changes are valid.
 ## Adding the ChangeSet persister
 Create the directory `app/change_set_persisters`
-Add the file [change_set_persister.rb]() to that directory.
+Add the file [change_set_persister.rb](https://github.com/FCRodriguez7/YaleLib_Prototype_Valkyrie/blob/playground/app/change_set_persisters/change_set_persister.rb) to that directory.
 * This allows any changes we make to objects to be saved
 ## Add ChangeSet
 under `app/models` create the file `map_change_set.rb` 
