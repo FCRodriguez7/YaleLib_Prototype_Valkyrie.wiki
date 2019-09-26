@@ -17,6 +17,7 @@ end
 
 ```
 ## Testing
+IN `RAILS C`
 ```ruby
 map_object = Map.new(title: "Alen")
 mychangeset = MapChangeSet.new(map_object)
