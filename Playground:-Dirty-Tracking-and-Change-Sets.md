@@ -36,10 +36,13 @@ map_object.title # ["Alen"]
 
 mychangeset.sync #applies changes from map_object to the change set
 map_object.title# ["Alen redux"]
-
+```
+## Persisting
+```ruby
 change_set_persister = ChangeSetPersister.new(
   metadata_adapter: Valkyrie.config.metadata_adapter,
   storage_adapter: Valkyrie.config.storage_adapter
 )
 updated_resource = change_set_persister.save(change_set: mychangeset)
 ```
+> Does not work inside rails c. Next steps would be to insert this into a controller and manipulate the object and persist a changeset in it.
