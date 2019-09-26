@@ -46,6 +46,7 @@ mychangeset.sync #applies changes from map_object to the change set
 map_object.title# ["Alen redux"]
 ```
 ## Persisting
+*If you want to see the changes in Solr/Blacklight go to `config/valkyrie.yml` Under the `development` stanza, change the `metadata_adapter` to `solr`*
 ```ruby
 change_set_persister = ChangeSetPersister.new(
   metadata_adapter: Valkyrie.config.metadata_adapter,
