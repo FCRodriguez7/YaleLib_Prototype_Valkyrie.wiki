@@ -1,24 +1,40 @@
+## Info
 Dirty Tracking avoids unwanted changes when tracking modifications of objects. Changesets allow the consolidation of object changes across many sources to ensure these changes are valid.
-
-
+## Adding the ChangeSet persister
+Create the directory `app/change_set_persisters`
+Add the file [change_set_persister.rb]() to that directory.
+* This allows any changes we make to objects to be saved
+## Add ChangeSet
+under `app/models` create the file `map_change_set.rb` 
+Inside that file add the following:
 ```ruby
-ng = NextGen.new(title: "Alen")
-mychangeset = MyChangeSet.new(ng)
-mychangeset.valid? #false, since ng does not have member_ids
+class MapChangeSet < Valkyrie::ChangeSet
+  self.fields = [:title]
+  self.fields = [:member_ids]
+  validates :title, presence: true
+  validates :member_ids, presence: true
+end
 
-ng.member_ids = [12,11] #now give ng member_ids
+```
+## Testing
+```ruby
+map_object = Map.new(title: "Alen")
+mychangeset = MapChangeSet.new(map_object)
+mychangeset.valid? #false, since map_object does not have member_ids
 
-mychangeset2 = MyChangeSet.new(ng)
+map_object.member_ids = [12,11] #now give map_object member_ids
+
+mychangeset2 = MapChangeSet.new(map_object)
 mychangeset2.valid? #true, since both the title and member_ids fields are valid
 
 mychangeset.changed? #false, the changeset is only aware if itself has been changed.
-mychangeset.validate #(title: "newAlen")
+mychangeset.validate #(title: "Alen redux")
 mychangeset.changed #{title: => true}
 
-ng.title # Alen
+map_object.title # Alen
 
-mychangeset.sync
-ng.title # newAlen
+mychangeset.sync #applies changes to
+map_object.title # Alen
 
 change_set_persister = ChangeSetPersister.new(
   metadata_adapter: Valkyrie.config.metadata_adapter,
