@@ -33,8 +33,8 @@ mychangeset.changed #{title: => true}
 
 map_object.title # Alen
 
-mychangeset.sync #applies changes to
-map_object.title # Alen
+mychangeset.sync #applies changes from map_object to the change set
+map_object.title # Alen redux
 
 change_set_persister = ChangeSetPersister.new(
   metadata_adapter: Valkyrie.config.metadata_adapter,
