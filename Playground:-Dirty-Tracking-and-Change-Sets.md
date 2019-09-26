@@ -23,7 +23,7 @@ spring stop
 spring binstub --all
 spring start
 ```
-> This is so the ChangeSetPersister can be used
+> This is so the ChangeSetPersister can be used in rails c
 ## Testing
 In `rails c`
 ```ruby
