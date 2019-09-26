@@ -12,7 +12,7 @@ You can namespace your model class by including a slash in the model name:
 Then generate a decorator for your model.
 `rails generate decorator <NameOfModel>`
 
-Move that decorator from `app/models/decorators` to `app/models`
+Move <files_name_decorator> from `app/models/decorators` to `app/models`
 
 If you recieve an error message attempting to decorate an object check config/initializers/valkyrie.rb for 
 `connection = RSolr.connect :url => 'http://127.0.0.1:8983/solr/< Core_Name >'`
